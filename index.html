@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Seafer — Find Anything in Your Files</title>
+
+    <meta name="description"
+        content="Meet Seafer, the Android document search app. Find text inside PDFs, scanned documents and images directly on your phone.">
+
+    <meta name="theme-color" content="#0B203B">
+
+    <meta property="og:title" content="Seafer — Your Files, Searchable">
+    <meta property="og:description"
+        content="Find anything inside your PDFs, documents and images.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/webp" href="assets/seafer-logo.webp">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="#" class="brand">
+                <img src="assets/seafer-logo.webp"
+                     alt="Seafer logo"
+                     class="brand-logo">
+
+                <span>seafer<span class="brand-dot">.</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">Features</a>
+                <a href="#privacy">Privacy</a>
+                <a href="#download">Download</a>
+            </nav>
+
+            <a href="#download" class="nav-button">
+                Get Seafer <span>↗</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-content" data-reveal>
+
+                <div class="announcement">
+                    <span class="announcement-dot"></span>
+                    MADE FOR YOUR ANDROID PHONE
+                </div>
+
+                <h1>
+                    Your files.<br>
+                    Your phone.<br>
+                    <span>Everything searchable.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Stop searching through endless folders.
+                    Find words inside PDFs, scanned documents
+                    and images — all with Seafer.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#download" class="primary-button">
+                        Explore Seafer
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#features" class="secondary-button">
+                        Discover features
+                    </a>
+
+                </div>
+
+                <div class="hero-meta">
+                    <span>✦ Android app</span>
+                    <span>✦ On-device document indexing</span>
+                    <span>✦ Free plan available</span>
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT PREVIEW -->
+
+            <div class="hero-visual" data-reveal>
+
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+
+                <div class="phone-card">
+
+                    <div class="phone-top">
+                        <span>9:41</span>
+                        <span>● ● ●</span>
+                    </div>
+
+                    <div class="phone-brand">
+                        <img src="assets/seafer-logo.webp"
+                             alt=""
+                             class="phone-logo">
+
+                        <div>
+                            <strong>Seafer</strong>
+                            <small>Your personal search</small>
+                        </div>
+                    </div>
+
+                    <div class="search-preview">
+                        <span>⌕</span>
+                        <span>Search your documents...</span>
+                    </div>
+
+                    <div class="preview-label">
+                        RECENT DOCUMENTS
+                    </div>
+
+                    <div class="document-item">
+                        <div class="document-icon pdf-icon">PDF</div>
+                        <div>
+                            <strong>Physics Notes.pdf</strong>
+                            <small>12 pages · PDF document</small>
+                        </div>
+                        <span class="document-arrow">↗</span>
+                    </div>
+
+                    <div class="document-item">
+                        <div class="document-icon image-icon">IMG</div>
+                        <div>
+                            <strong>Study Screenshot</strong>
+                            <small>Image · Text indexed</small>
+                        </div>
+                        <span class="document-arrow">↗</span>
+                    </div>
+
+                    <div class="document-item">
+                        <div class="document-icon doc-icon">DOC</div>
+                        <div>
+                            <strong>Meeting Notes.pdf</strong>
+                            <small>8 pages · PDF document</small>
+                        </div>
+                        <span class="document-arrow">↗</span>
+                    </div>
+
+                    <div class="phone-bottom">
+                        <span>⌂</span>
+                        <span>⌕</span>
+                        <span>▣</span>
+                        <span>◉</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-tag tag-top">
+                    <span>✦</span> Search smarter
+                </div>
+
+                <div class="floating-tag tag-bottom">
+                    <span>✓</span> Documents indexed
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRO STRIP -->
+
+        <section class="intro-strip">
+
+            <div>
+                <span class="strip-number">01</span>
+                <strong>Find</strong>
+                <small>Search document text</small>
+            </div>
+
+            <div>
+                <span class="strip-number">02</span>
+                <strong>Discover</strong>
+                <small>Explore your files</small>
+            </div>
+
+            <div>
+                <span class="strip-number">03</span>
+                <strong>Organize</strong>
+                <small>Keep everything together</small>
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section class="features section-padding" id="features">
+
+            <div class="section-heading" data-reveal>
+
+                <span class="eyebrow">WHAT MAKES SEAFER DIFFERENT</span>
+
+                <h2>
+                    Less searching.<br>
+                    <span>More finding.</span>
+                </h2>
+
+                <p>
+                    Your phone already has the information.
+                    Seafer helps you find it.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <article class="feature-card feature-large" data-reveal>
+
+                    <div class="feature-icon teal-icon">⌕</div>
+
+                    <span class="feature-number">01 / SEARCH</span>
+
+                    <h3>Search beyond filenames.</h3>
+
+                    <p>
+                        Find words and phrases inside your
+                        indexed documents instead of opening
+                        every file one by one.
+                    </p>
+
+                    <div class="feature-decoration search-decoration">
+                        <div>Newton's second law</div>
+                        <div>Physics Notes.pdf <span>FOUND</span></div>
+                    </div>
+
+                </article>
+
+
+                <article class="feature-card" data-reveal>
+
+                    <div class="feature-icon purple-icon">PDF</div>
+
+                    <span class="feature-number">02 / PDF</span>
+
+                    <h3>Scanned PDFs, too.</h3>
+
+                    <p>
+                        OCR helps recognize text from scanned
+                        PDF pages and makes it searchable.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card" data-reveal>
+
+                    <div class="feature-icon blue-icon">IMG</div>
+
+                    <span class="feature-number">03 / IMAGES</span>
+
+                    <h3>Find text in images.</h3>
+
+                    <p>
+                        Search readable text found in your
+                        indexed screenshots and pictures.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card" data-reveal>
+
+                    <div class="feature-icon green-icon">▦</div>
+
+                    <span class="feature-number">04 / ORGANIZE</span>
+
+                    <h3>Your files, your way.</h3>
+
+                    <p>
+                        Use favorites and collections to keep
+                        important documents organized.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card" data-reveal>
+
+                    <div class="feature-icon orange-icon">↗</div>
+
+                    <span class="feature-number">05 / QUICK ACCESS</span>
+
+                    <h3>Get to your files faster.</h3>
+
+                    <p>
+                        Use the home-screen widget and
+                        available quick-access features.
+                        Some features require Premium.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRIVACY -->
+
+        <section class="privacy-section section-padding" id="privacy">
+
+            <div class="privacy-content" data-reveal>
+
+                <span class="eyebrow">BUILT AROUND YOUR PHONE</span>
+
+                <h2>
+                    Your documents<br>
+                    stay <span>close to you.</span>
+                </h2>
+
+                <p>
+                    Seafer is designed around on-device
+                    document indexing and search.
+                    Your personal document library is
+                    processed on your phone.
+                </p>
+
+                <p class="privacy-note">
+                    Account authentication and referral
+                    information use Firebase services.
+                </p>
+
+                <div class="privacy-points">
+                    <div><span>✓</span> On-device document indexing</div>
+                    <div><span>✓</span> Local document search</div>
+                    <div><span>✓</span> Your files remain under your control</div>
+                </div>
+
+            </div>
+
+            <div class="privacy-visual" data-reveal>
+
+                <div class="privacy-circle">
+                    <div class="privacy-lock">⌑</div>
+                    <span>YOUR PHONE</span>
+                    <strong>Your documents</strong>
+                    <small>Indexed locally</small>
+                </div>
+
+                <div class="privacy-orbit"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOWNLOAD -->
+
+        <section class="download-section section-padding" id="download">
+
+            <div class="download-card" data-reveal>
+
+                <div class="download-glow"></div>
+
+                <div class="download-content">
+
+                    <span class="eyebrow">
+                        READY WHEN YOU ARE
+                    </span>
+
+                    <h2>
+                        Give your files<br>
+                        a better way to be found.
+                    </h2>
+
+                    <p>
+                        Get Seafer for Android and discover
+                        a smarter way to search your documents.
+                    </p>
+
+                    <a
+                        href="https://github.com/YOUR_GITHUB_USERNAME/seafer-website/releases/latest/download/seafer-release.apk"
+                        class="download-button"
+                        id="downloadButton"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Download Seafer APK
+                        <span>↓</span>
+                    </a>
+
+                    <div class="download-info">
+                        Version 1.1.0 · Android 9+
+                        <span>Early Access</span>
+                    </div>
+
+                    <p class="install-note">
+                        Android may ask you to confirm installation
+                        of an app downloaded outside Google Play.
+                    </p>
+
+                </div>
+
+                <div class="download-logo">
+                    <img src="assets/seafer-logo.webp" alt="Seafer">
+                    <span>seafer.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+
+        <section class="faq-section section-padding">
+
+            <div class="section-heading" data-reveal>
+
+                <span class="eyebrow">GOT QUESTIONS?</span>
+
+                <h2>Frequently asked <span>questions.</span></h2>
+
+            </div>
+
+
+            <div class="faq-list" data-reveal>
+
+                <details>
+                    <summary>What is Seafer?</summary>
+                    <p>
+                        Seafer is an Android app that helps you
+                        search text inside indexed PDFs,
+                        scanned documents and images.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Is Seafer free?</summary>
+                    <p>
+                        Seafer includes a Freemium plan.
+                        Some additional features are available
+                        through the Premium plan.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Which Android versions are supported?</summary>
+                    <p>
+                        Seafer requires Android 9 or newer.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Does Seafer upload all my documents?</summary>
+                    <p>
+                        Document indexing and search are designed
+                        to work on your phone. Firebase is used
+                        for account and referral features.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>How do I install Seafer?</summary>
+                    <p>
+                        Download the APK, open it on your Android
+                        phone and follow Android's installation
+                        instructions.
+                    </p>
+                </details>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <a href="#" class="brand footer-brand">
+                <img src="assets/seafer-logo.webp"
+                     alt="Seafer logo"
+                     class="brand-logo">
+
+                <span>seafer<span class="brand-dot">.</span></span>
+            </a>
+
+            <p>
+                Find anything. Instantly.
+            </p>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>© <span id="currentYear"></span> Seafer. All rights reserved.</span>
+
+            <span>Made for Android.</span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
